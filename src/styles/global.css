@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #23352e;
+  background: #f7faf8;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --green: #16845b;
+  --green-dark: #106b49;
+  --green-light: #e8f5ee;
+
+  --teal: #159e9a;
+  --teal-light: #e8f7f6;
+
+  --text: #23352e;
+  --muted: #788780;
+
+  --background: #f7faf8;
+  --surface: #ffffff;
+  --border: #e7eeea;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+
+  --shadow-sm: 0 4px 16px rgba(25, 70, 50, 0.05);
+  --shadow-md: 0 12px 35px rgba(25, 70, 50, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.bioverse {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.bioverse-header {
+  width: 100%;
+  min-height: 82px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid var(--border);
+}
+
+.bioverse-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: "Outfit", sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: var(--green-dark);
+}
+
+.brand-symbol {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  color: white;
+  background: var(--green);
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.platform-status {
+  padding: 8px 14px;
+  border-radius: 30px;
+  background: var(--green-light);
+  color: var(--green-dark);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.bioverse-hero {
+  width: 100%;
+  max-width: 1050px;
+  margin: auto;
+  padding: 110px 24px 125px;
+  text-align: center;
+}
+
+.hero-label {
+  display: inline-block;
+  margin-bottom: 28px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.bioverse-hero h1 {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(42px, 7vw, 78px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -2px;
+  color: var(--text);
+}
+
+.bioverse-hero h1 span {
+  color: var(--green);
+}
+
+.bioverse-hero p {
+  max-width: 580px;
+  margin: 28px auto;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.hero-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 13px 20px;
+  border: 1px solid var(--border);
+  border-radius: 40px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: var(--shadow-sm);
+}
+
+.status-indicator {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #20a66b;
+  box-shadow: 0 0 0 4px #e4f6ec;
+}
+
+.bioverse-footer {
+  padding: 25px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .bioverse-header {
+    min-height: 70px;
+    padding: 0 20px;
+  }
+
+  .bioverse-brand {
+    font-size: 18px;
+  }
+
+  .brand-symbol {
+    width: 34px;
+    height: 34px;
+  }
+
+  .platform-status {
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+
+  .bioverse-hero {
+    padding: 90px 22px;
+  }
+
+  .bioverse-hero h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .bioverse-hero p {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
